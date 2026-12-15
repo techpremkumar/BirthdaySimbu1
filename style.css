@@ -1023,3 +1023,85 @@ body {
     color: white;
     z-index: 10000000000000000;
 }
+
+/* Birthday page and envelope refinements */
+.date__of__birth.is-visible {
+    width: 300px;
+    height: 50px;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    z-index: 1;
+    transition: width .8s ease, opacity .5s ease;
+}
+.boxMail .boxMail-container .card2 h2 {
+    opacity: 1;
+    visibility: visible;
+    line-height: 1.35;
+    font-size: clamp(13px, 1.25vw, 18px);
+    padding: 18px 22px;
+    text-indent: 0;
+    overflow-y: auto;
+    max-height: 100%;
+}
+.boxMail .boxMail-container .card2 h3 {
+    opacity: 1;
+    visibility: visible;
+    padding: 18px 22px 8px;
+}
+.boxMail .boxMail-container:hover .card2 h2,
+.boxMail .boxMail-container:hover .card2 h3 {
+    animation: none;
+}
+.boxMail .fa-xmark {
+    background: transparent;
+    border: 0;
+}
+#btn__letter:focus-visible,
+.boxMail .fa-xmark:focus-visible {
+    outline: 3px solid #333;
+    outline-offset: 4px;
+}
+@media (max-width: 760px) {
+    body, html { min-height: 100%; height: auto; }
+    #wrapper { min-height: 100vh; height: auto; overflow: hidden; padding-bottom: 36px; }
+    .content { gap: 34px; padding: 30px 16px 50px; }
+    .content .left, .content .right { width: 100%; }
+    .title { font-size: clamp(1.5rem, 8vw, 2.5rem); }
+    .content .right .image { width: min(68vw, 280px); height: min(68vw, 280px); }
+    .cricle { right: 2%; top: 0; }
+    .right .balloon_two { right: -35px; }
+    .boxMail .boxMail-container {
+        width: min(92vw, 440px);
+        height: min(76vh, 620px);
+        flex-direction: column;
+        transform: none;
+    }
+    .boxMail .boxMail-container:hover { transform: none; }
+    .boxMail .boxMail-container .card1,
+    .boxMail .boxMail-container .card2 {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        height: 50%;
+        transform: none;
+    }
+    .boxMail .boxMail-container:hover .card1 {
+        transform: none;
+    }
+    .boxMail .boxMail-container .card1 h3 { font-size: 25px; }
+    .boxMail .boxMail-container .card2 h2 {
+        font-size: 13px;
+        padding: 8px 16px;
+    }
+    .boxMail .boxMail-container .card2 h3 { padding: 10px 16px 4px; font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
